@@ -163,7 +163,7 @@ The dashboard includes interactive filters for registry, geographical category a
 
 Provides an overall view of the compiled project dataset, including total projects, registries, project distribution and project categories.
 
-![Market Overview](6_dashboard_screenshots/1._Market_Overview.png)
+![Market Overview](<6. dashboard screenshot/1. Market Overview.png>)
 
 ### 7.2 Geographical Analysis
 
