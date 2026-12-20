@@ -169,25 +169,25 @@ Provides an overall view of the compiled project dataset, including total projec
 
 Examines geographical coverage, single-state projects, multiple-state projects, missing state information and the top states by project count.
 
-![Geographical Analysis](06_Dashboard_Screenshots/02_Geographical_Analysis.png)
+![Geographical Analysis](<6. dashboard screenshot/2. Geographical Analysis.png>)
 
 ### 7.3 Project Characteristics
 
 Explores project categories, methodologies and registry status to understand the characteristics of the compiled carbon-project records.
 
-![Project Characteristics](06_Dashboard_Screenshots/03_Project_Characteristics.png)
+![Project Characteristics](<6. dashboard screenshot/3. Project Characteristics.png>)
 
 ### 7.4 Credit Analysis
 
 Presents reported credits issued, retired and remaining, along with the availability of credit information across project records.
 
-![Credit Analysis](06_Dashboard_Screenshots/04_Credit_Analysis.png)
+![Credit Analysis](<6. dashboard screenshot/4. Credit Analysis.png>)
 
 ### 7.5 Data Quality
 
 Highlights missing information and data completeness across geographical, methodology and credit-related fields.
 
-![Data Quality](06_Dashboard_Screenshots/05_Data_Quality.png)
+![Data Quality](<6. dashboard screenshot/5. Data Quality.png>)
 
 ## 8. Data Limitations
 
